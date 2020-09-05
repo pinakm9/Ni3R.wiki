@@ -1,9 +1,9 @@
-**Custom Loss function**
+#Custom Loss function
 - solve dy/dx = cos(x) , y(0) = 0, using neural network. Input: x = [0,2*pi]
 
 - you need automatic differentiation for writing the loss function.
 
- References:
+**References**
 
 __Automatic differentiation__:
 * Algorithm: Pinak notes. (link)
