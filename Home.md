@@ -11,3 +11,7 @@ __Automatic differentiation__:
 
 __Wrapper__:
 * what is wrapper function? (Python decorators).
+
+# Other possible architectures:
+* RNNs and Reservoir's computing
+* Gaussian Process Regression
