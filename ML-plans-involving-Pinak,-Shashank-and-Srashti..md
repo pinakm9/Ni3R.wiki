@@ -15,7 +15,7 @@ __Wrapper__:
 
 __ ODEs/PDEs and NNs__:
 * [overview with Julia packages](https://mitmath.github.io/18337/lecture15/diffeq_machine_learning)
-* [Neural ODEs blog with Github codes] (https://towardsdatascience.com/neural-odes-breakdown-of-another-deep-learning-breakthrough-3e78c7213795)
+* [Neural ODEs blog with Github codes](https://towardsdatascience.com/neural-odes-breakdown-of-another-deep-learning-breakthrough-3e78c7213795)
 
 # Other possible architectures
 * RNNs and Reservoir's computing
