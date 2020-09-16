@@ -14,9 +14,10 @@ __Wrapper__:
 * [A useful discussion on passing addition args to the objective function](https://github.com/keras-team/keras/issues/2121#issuecomment-214551349)
 
 __ODEs/PDEs and NNs__:
-* [overview with Julia packages](https://mitmath.github.io/18337/lecture15/diffeq_machine_learning)
-* [Neural ODEs blog with Github codes](https://towardsdatascience.com/neural-odes-breakdown-of-another-deep-learning-breakthrough-3e78c7213795)
+* [Paper Neural ODEs](https://arxiv.org/pdf/1806.07366.pdf)
+* [Neural ODEs blog describing the paper above along with Github codes](https://towardsdatascience.com/neural-odes-breakdown-of-another-deep-learning-breakthrough-3e78c7213795)
 
+* [overview with Julia packages](https://mitmath.github.io/18337/lecture15/diffeq_machine_learning)
 # Other possible architectures
 * RNNs and Reservoir's computing
 * Gaussian Process Regression
