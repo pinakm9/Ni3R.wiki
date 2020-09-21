@@ -6,3 +6,5 @@
 - https://github.com/ericjang/normalizing-flows-tutorial
 # A mature implementation
 - https://github.com/LukasRinder/normalizing-flows
+# Variational Inference with Normalizing flows
+- https://arxiv.org/pdf/1505.05770.pdf
