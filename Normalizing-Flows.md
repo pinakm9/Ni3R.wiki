@@ -8,3 +8,5 @@
 - https://github.com/LukasRinder/normalizing-flows
 # Variational Inference with Normalizing flows
 - https://arxiv.org/pdf/1505.05770.pdf
+- for GWs: https://arxiv.org/abs/2008.03312
+repository: https://github.com/stephengreen/lfi-gw
